@@ -1,29 +1,26 @@
 import javax.swing.*;
 import java.awt.FlowLayout;
 import java.awt.event.ActionListener;
+import java.awt.event.ActionEvent;
 public class Gui extends JFrame{
     Gui(){
-    super("Reality")
+    super("Reality");
     setLayout(new FlowLayout());
-    private JLabel lblHeading,lblUserName,lblPassword;
-    private JButton btnProceed,btnExit,btnChange;
-    private JTextField txtUsername;
-    private JPasswordField pwdPassword;
     setVisible(true);
     setSize(350,400);
     setDefaultCloseOperation(EXIT_ON_CLOSE);
     JLabel lblHeading=new JLabel("LOGIN PAGE");
     JLabel lblUserName=new JLabel("Username");
-    JTextField txtUsername=new JTextField("Username")
+    JTextField txtUsername=new JTextField("Username", 20);
     JLabel lblPassword=new JLabel("Password");
-    JPasswordField pwdPassword =new JPasswordField("Password");
+    JPasswordField pwdPassword =new JPasswordField("Password", 20);
     JButton btnChange=new JButton("Change");
     JButton btnProceed=new JButton("Proceed");
     JButton btnExit=new JButton("Exit");
     add(lblHeading);
     add(lblUserName);
     add(lblPassword);
-    add(btnProceed)
+    add(btnProceed);
     add(btnExit);
     add(btnChange);
     
@@ -85,4 +82,3 @@ public class Gui extends JFrame{
     }
 }
     
-}
